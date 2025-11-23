@@ -76,3 +76,18 @@ body{
 .navbar .btn-primary:hover {
     background: var(--bs-primary);
 }
+.btn .btn-sm-square {
+    display: block;
+    margin-bottom: 5px;
+    padding: 0;
+    text-align: left;
+    color: rgba(255, 255, 255, .5);
+    font-weight: normal;
+    text-transform: capitalize;
+    transition: .3s;
+}
+.btn.btn-sm-square:hover {
+    color: rgb(233, 198, 145);
+    letter-spacing: 1px;
+    box-shadow: none;
+}
