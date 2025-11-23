@@ -1,0 +1,9 @@
+.page-header{
+    background: url('/assets/homeass/img/page-header.jpg') top left no-repeat;
+    background-size: cover;
+}
+input:focus, textarea:focus, select:focus{
+    outline: none;
+    border: 2px solid rgb(216, 178, 120); ;
+    box-shadow: 0 0 4px rgb(216, 178, 120); ;
+}

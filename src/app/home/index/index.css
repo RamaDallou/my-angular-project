@@ -1,0 +1,186 @@
+.hero-header {
+    background: url('/assets/homeass/img/hero-bg.jpg') top left no-repeat;
+    background-size: cover;
+}
+
+@media (min-width: 992px) {
+    .hero-header .container {
+        max-width: 100% !important;
+    }
+
+    .hero-header .hero-header-text  {
+        padding-left: calc(((100% - 960px) / 2) + .75rem);
+    }
+}
+
+@media (min-width: 1200px) {
+    .hero-header .hero-header-text  {
+        padding-left: calc(((100% - 1140px) / 2) + .75rem);
+    }
+}
+
+@media (min-width: 1400px) {
+    .hero-header .hero-header-text  {
+        padding-left: calc(((100% - 1320px) / 2) + .75rem);
+    }
+}
+.page-header {
+background-image: url('/assets/homeass/img/page-header.jpg');
+    background-size: contain;
+}
+@media (max-width: 768px) {
+    .service .service-item {
+        border: none !important;
+        box-shadow: 0 0 45px rgba(0, 0, 0, .05);
+    }
+}
+
+@media (min-width: 992px) {
+    .service .service-item.border-lg-end {
+        border-right: 1px solid #dee2e6;
+    }
+
+    .service .service-item.border-lg-end-0 {
+        border-right: none !important;
+    }
+
+    .service .service-item.border-lg-bottom-0 {
+        border-bottom: none !important;
+    }
+}
+.team {
+    position: relative;
+}
+
+.team::before {
+    position: absolute;
+    content: "";
+    width: 200%;
+    height: 200px;
+    top: 50%;
+    left: -50%;
+    transform: translateY(-50%);
+    margin-top: 1rem;
+    background: rgb(126, 94, 47);
+}
+
+.team-item img {
+    transition: .5s;
+}
+  
+.team-item:hover img {
+    transform: scale(1.2);
+}
+  
+.team-overlay {
+    position: absolute;
+    padding: 30px;
+    right: 30px;
+    bottom: 30px;
+    left: 30px;
+    text-align: center;
+    background: rgba(255, 255, 255, .5);
+    transition: .5s;
+    z-index: 1;
+}
+
+.team-item:hover .team-overlay {
+    background: rgba(255, 255, 255, .9);
+}
+
+.team-overlay p {
+    letter-spacing: 1px;
+}
+
+.testimonial-slider {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+input[type=radio] {
+  display: none;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  width: 260px;
+  background: #f2f2f2;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  opacity: 0.5;
+  transform: scale(0.9);
+  transition: .3s;
+}
+
+.icon {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.img {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  margin: 10px 0;
+}
+
+/* Active Cards */
+#s1:checked ~ .cards .c1,
+#s2:checked ~ .cards .c2,
+#s3:checked ~ .cards .c3,
+#s4:checked ~ .cards .c4{
+  opacity: 1;
+  background: #c8a67f;
+  transform: scale(1);
+}
+
+/* Arrows Style */
+.arrow {
+  position: absolute;
+  top: 50%;
+  font-size: 40px;
+  cursor: pointer;
+  padding: 5px 15px;
+  border-radius: 10px;
+  background: #c8a67f;
+  color: white;
+  transform: translateY(-50%);
+  transition: .2s;
+}
+
+.arrow:hover {
+  background: #b08d68;
+}
+
+/* Show arrows depending on selected slide */
+#s1:checked ~ #left1,
+#s2:checked ~ #left2,
+#s3:checked ~ #left3,
+#s4:checked ~ #left4 {
+  display: block;
+  text-align: center;
+  transform: translate(-20px,144px);
+  font-size: 25px;
+}
+
+#s1:checked ~ #right1,
+#s2:checked ~ #right2,
+#s3:checked ~ #right3,
+#s4:checked ~ #right4{
+  display: block;
+  text-align: center;
+  transform: translate(20px,144px);
+  font-size: 25px;
+}
+
+.arrow {
+  display: none;
+}
